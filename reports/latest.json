@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-11-28 22:38",
+  "stamp": "2026-11-29 11:37",
   "total": 88,
   "results": [
     {
       "site": "가전무쌍",
       "wake": {
         "ok": true,
-        "ms": 151,
+        "ms": 204,
         "status": 200
       },
       "auth": {
@@ -17,80 +17,80 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 2196,
+          "ms": 2101,
           "issues": [],
           "retried": true
         },
         {
           "path": "/login",
           "status": 200,
-          "ms": 2296,
+          "ms": 2209,
           "issues": []
         },
         {
           "path": "/signup",
           "status": 200,
-          "ms": 2050,
+          "ms": 2065,
           "issues": []
         },
         {
           "path": "/b2b/pricing",
           "status": 200,
-          "ms": 2145,
+          "ms": 2063,
           "issues": []
         },
         {
           "path": "/home",
           "status": 200,
-          "ms": 4653,
+          "ms": 4886,
           "issues": []
         },
         {
           "path": "/b2b",
           "status": 200,
-          "ms": 4660,
+          "ms": 4821,
           "issues": []
         },
         {
           "path": "/b2b/analysis",
           "status": 200,
-          "ms": 4763,
+          "ms": 4791,
           "issues": []
         },
         {
           "path": "/trend",
           "status": 200,
-          "ms": 4860,
+          "ms": 4985,
           "issues": []
         },
         {
           "path": "/timing",
           "status": 200,
-          "ms": 4767,
+          "ms": 4977,
           "issues": []
         },
         {
           "path": "/compare",
           "status": 200,
-          "ms": 5064,
+          "ms": 5075,
           "issues": []
         },
         {
           "path": "/recommend",
           "status": 200,
-          "ms": 4764,
+          "ms": 4778,
           "issues": []
         },
         {
           "path": "/chat",
           "status": 200,
-          "ms": 5045,
+          "ms": 4987,
           "issues": []
         },
         {
           "path": "/mypage",
           "status": 200,
-          "ms": 4755,
+          "ms": 4973,
           "issues": []
         }
       ],
@@ -100,7 +100,7 @@
       "site": "Persona",
       "wake": {
         "ok": false,
-        "ms": 121540
+        "ms": 122515
       },
       "auth": {
         "tried": true,
@@ -110,16 +110,8 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 2170,
+          "ms": 2086,
           "issues": [
-            {
-              "type": "콘솔 에러",
-              "detail": "Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'"
-            },
-            {
-              "type": "요청 실패",
-              "detail": "GET /health (net::ERR_FAILED)"
-            },
             {
               "type": "콘솔 에러",
               "detail": "Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'"
@@ -134,7 +126,7 @@
         {
           "path": "/marketplace",
           "status": 200,
-          "ms": 2081,
+          "ms": 2072,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -162,7 +154,7 @@
         {
           "path": "/pricing",
           "status": 200,
-          "ms": 2054,
+          "ms": 2084,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -178,7 +170,7 @@
         {
           "path": "/login",
           "status": 200,
-          "ms": 2045,
+          "ms": 2074,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -202,7 +194,7 @@
         {
           "path": "/register",
           "status": 200,
-          "ms": 2053,
+          "ms": 2175,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -216,13 +208,13 @@
           "retried": true
         }
       ],
-      "count": 19
+      "count": 17
     },
     {
       "site": "Moodiary",
       "wake": {
         "ok": false,
-        "ms": 121489
+        "ms": 122506
       },
       "auth": {
         "tried": true,
@@ -233,7 +225,7 @@
         {
           "path": "/login",
           "status": 200,
-          "ms": 2061,
+          "ms": 2296,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -261,7 +253,7 @@
       "site": "Neatly",
       "wake": {
         "ok": false,
-        "ms": 121591
+        "ms": 122575
       },
       "auth": {
         "tried": true,
@@ -271,7 +263,7 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 2067,
+          "ms": 2287,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -287,7 +279,7 @@
         {
           "path": "/login",
           "status": 200,
-          "ms": 2059,
+          "ms": 2094,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -303,7 +295,7 @@
         {
           "path": "/register",
           "status": 200,
-          "ms": 2330,
+          "ms": 2084,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -319,7 +311,7 @@
         {
           "path": "/plans",
           "status": 200,
-          "ms": 2063,
+          "ms": 2089,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -339,7 +331,7 @@
       "site": "ClearWay",
       "wake": {
         "ok": false,
-        "ms": 121460
+        "ms": 122462
       },
       "auth": {
         "tried": false
@@ -348,16 +340,8 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 2053,
+          "ms": 2115,
           "issues": [
-            {
-              "type": "콘솔 에러",
-              "detail": "Access to fetch at 'https://clearway-3z2c.onrender.com/health' from origin 'https://clear-way-drab.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' t"
-            },
-            {
-              "type": "요청 실패",
-              "detail": "GET /health (net::ERR_FAILED)"
-            },
             {
               "type": "콘솔 에러",
               "detail": "Access to fetch at 'https://clearway-3z2c.onrender.com/api/v1/reviews' from origin 'https://clear-way-drab.vercel.app' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an"
@@ -373,6 +357,14 @@
             {
               "type": "요청 실패",
               "detail": "GET /api/v1/notices (net::ERR_FAILED)"
+            },
+            {
+              "type": "콘솔 에러",
+              "detail": "Access to fetch at 'https://clearway-3z2c.onrender.com/health' from origin 'https://clear-way-drab.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' t"
+            },
+            {
+              "type": "요청 실패",
+              "detail": "GET /health (net::ERR_FAILED)"
             }
           ],
           "retried": true
@@ -384,7 +376,7 @@
       "site": "NewsDeliver",
       "wake": {
         "ok": false,
-        "ms": 121495
+        "ms": 122541
       },
       "auth": {
         "tried": true,
@@ -394,15 +386,15 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 2073,
+          "ms": 2278,
           "issues": [
             {
               "type": "콘솔 에러",
-              "detail": "Access to fetch at 'https://newsdeliver.onrender.com/api/age-news?group=teen' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to"
+              "detail": "Access to fetch at 'https://newsdeliver.onrender.com/api/market' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to"
             },
             {
               "type": "요청 실패",
-              "detail": "GET /api/age-news (net::ERR_FAILED)"
+              "detail": "GET /api/market (net::ERR_FAILED)"
             },
             {
               "type": "콘솔 에러",
@@ -411,6 +403,14 @@
             {
               "type": "요청 실패",
               "detail": "GET /health (net::ERR_FAILED)"
+            },
+            {
+              "type": "콘솔 에러",
+              "detail": "Access to fetch at 'https://newsdeliver.onrender.com/api/age-news?group=teen' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to"
+            },
+            {
+              "type": "요청 실패",
+              "detail": "GET /api/age-news (net::ERR_FAILED)"
             },
             {
               "type": "콘솔 에러",
@@ -435,14 +435,6 @@
             {
               "type": "요청 실패",
               "detail": "GET /api/age-news (net::ERR_FAILED)"
-            },
-            {
-              "type": "콘솔 에러",
-              "detail": "Access to fetch at 'https://newsdeliver.onrender.com/api/market' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to"
-            },
-            {
-              "type": "요청 실패",
-              "detail": "GET /api/market (net::ERR_FAILED)"
             },
             {
               "type": "콘솔 에러",
@@ -458,7 +450,7 @@
         {
           "path": "/news",
           "status": 200,
-          "ms": 2557,
+          "ms": 2601,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -490,7 +482,7 @@
         {
           "path": "/global-news",
           "status": 200,
-          "ms": 2564,
+          "ms": 2078,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -522,7 +514,7 @@
         {
           "path": "/search",
           "status": 200,
-          "ms": 2573,
+          "ms": 2076,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -554,7 +546,7 @@
         {
           "path": "/about",
           "status": 200,
-          "ms": 2062,
+          "ms": 2092,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -570,7 +562,7 @@
         {
           "path": "/subscribe",
           "status": 200,
-          "ms": 2068,
+          "ms": 2672,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -587,6 +579,14 @@
             {
               "type": "요청 실패",
               "detail": "GET /api/v1/subscribe (net::ERR_FAILED)"
+            },
+            {
+              "type": "콘솔 에러",
+              "detail": "Access to fetch at 'https://newsdeliver.onrender.com/api/v1/subscribe' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-co"
+            },
+            {
+              "type": "요청 실패",
+              "detail": "GET /api/v1/subscribe (net::ERR_FAILED)"
             }
           ],
           "retried": true
@@ -594,7 +594,7 @@
         {
           "path": "/login",
           "status": 200,
-          "ms": 2556,
+          "ms": 2627,
           "issues": [
             {
               "type": "콘솔 에러",
@@ -624,7 +624,7 @@
           "retried": true
         }
       ],
-      "count": 46
+      "count": 48
     }
   ]
 }
