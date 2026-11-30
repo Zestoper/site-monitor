@@ -1,15 +1,15 @@
-# 사이트 점검 리포트 (2026-11-30 11:56 KST)
+# 사이트 점검 리포트 (2026-12-01 01:14 KST)
 
-**문제 86건 발견**
+**문제 90건 발견**
 
 | 사이트 | 결과 | 서버 깨우기 | 로그인 |
 |---|---|---|---|
 | 가전무쌍 | ✅ | 0초 | 성공 |
-| Persona | ❌ 17건 | ❌ 실패 | ❌ 실패 |
+| Persona | ❌ 19건 | ❌ 실패 | ❌ 실패 |
 | Moodiary | ❌ 6건 | ❌ 실패 | ❌ 실패 |
 | Neatly | ❌ 10건 | ❌ 실패 | ❌ 실패 |
 | ClearWay | ❌ 7건 | ❌ 실패 | 건너뜀 |
-| NewsDeliver | ❌ 46건 | ❌ 실패 | ❌ 실패 |
+| NewsDeliver | ❌ 48건 | ❌ 실패 | ❌ 실패 |
 
 ## Persona
 https://persona-peach-rho.vercel.app
@@ -17,28 +17,30 @@ https://persona-peach-rho.vercel.app
 - **서버 깨우기 실패**: https://persona-5x3w.onrender.com/health 가 120초 안에 응답하지 않음
 - **로그인 실패** (로그인 화면에서 넘어가지 않음)
 
-### `/` (2.0초 · 두 번 확인)
+### `/` (2.1초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
-### `/marketplace` (2.0초 · 두 번 확인)
+### `/marketplace` (2.4초 · 두 번 확인)
+- **콘솔 에러**: Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'
+- **요청 실패**: GET /health (net::ERR_FAILED)
 - **콘솔 에러**: Access to XMLHttpRequest at 'https://persona-5x3w.onrender.com/api/v1/personas/public?sort=popular&search=&tag=&skip=0&limit=20' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
 - **요청 실패**: GET /api/v1/personas/public (net::ERR_FAILED)
 - **JS 예외**: Network Error
+
+### `/pricing` (2.1초 · 두 번 확인)
+- **콘솔 에러**: Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'
+- **요청 실패**: GET /health (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
-### `/pricing` (2.3초 · 두 번 확인)
-- **콘솔 에러**: Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'
-- **요청 실패**: GET /health (net::ERR_FAILED)
-
-### `/login` (2.0초 · 두 번 확인)
+### `/login` (2.3초 · 두 번 확인)
 - **콘솔 에러**: Access to XMLHttpRequest at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
 - **요청 실패**: GET /health (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
-### `/register` (2.1초 · 두 번 확인)
+### `/register` (2.3초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://persona-5x3w.onrender.com/health' from origin 'https://persona-peach-rho.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors'
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
@@ -48,11 +50,11 @@ https://moodiary-five.vercel.app
 - **서버 깨우기 실패**: https://moodiary-0she.onrender.com/health 가 120초 안에 응답하지 않음
 - **로그인 실패**: 화면 메시지: 서버 연결 실패
 
-### `/login` (2.0초 · 두 번 확인)
-- **콘솔 에러**: Access to fetch at 'https://moodiary-0she.onrender.com/health' from origin 'https://moodiary-five.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to
-- **요청 실패**: GET /health (net::ERR_FAILED)
+### `/login` (2.5초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://moodiary-0she.onrender.com/' from origin 'https://moodiary-five.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch
 - **요청 실패**: GET / (net::ERR_FAILED)
+- **콘솔 에러**: Access to fetch at 'https://moodiary-0she.onrender.com/health' from origin 'https://moodiary-five.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to
+- **요청 실패**: GET /health (net::ERR_FAILED)
 
 ## Neatly
 https://neatly-wheat.vercel.app
@@ -64,15 +66,15 @@ https://neatly-wheat.vercel.app
 - **콘솔 에러**: Access to fetch at 'https://neatly-backend-xzdm.onrender.com/health' from origin 'https://neatly-wheat.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cor
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
-### `/login` (2.0초 · 두 번 확인)
+### `/login` (2.3초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://neatly-backend-xzdm.onrender.com/health' from origin 'https://neatly-wheat.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cor
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
-### `/register` (2.0초 · 두 번 확인)
+### `/register` (2.3초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://neatly-backend-xzdm.onrender.com/health' from origin 'https://neatly-wheat.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cor
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
-### `/plans` (2.0초 · 두 번 확인)
+### `/plans` (2.3초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://neatly-backend-xzdm.onrender.com/health' from origin 'https://neatly-wheat.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cor
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
@@ -95,23 +97,23 @@ https://newsdeliver.vercel.app
 - **서버 깨우기 실패**: https://newsdeliver.onrender.com/health 가 120초 안에 응답하지 않음
 - **로그인 실패** (로그인 화면에서 넘어가지 않음)
 
-### `/` (2.5초 · 두 번 확인)
+### `/` (2.4초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/age-news?group=teen' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to
 - **요청 실패**: GET /api/age-news (net::ERR_FAILED)
-- **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/market' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to
-- **요청 실패**: GET /api/market (net::ERR_FAILED)
-- **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/home' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' t
-- **요청 실패**: GET /api/v1/home (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/health' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fet
 - **요청 실패**: GET /health (net::ERR_FAILED)
-- **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/age-news?group=teen' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to
-- **요청 실패**: GET /api/age-news (net::ERR_FAILED)
+- **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/market' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to
+- **요청 실패**: GET /api/market (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/home' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' t
 - **요청 실패**: GET /api/v1/home (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/market' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to
 - **요청 실패**: GET /api/market (net::ERR_FAILED)
+- **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/home' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' t
+- **요청 실패**: GET /api/v1/home (net::ERR_FAILED)
+- **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/age-news?group=teen' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to
+- **요청 실패**: GET /api/age-news (net::ERR_FAILED)
 
-### `/news` (2.0초 · 두 번 확인)
+### `/news` (2.7초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/health' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fet
 - **요청 실패**: GET /health (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/news?page=1' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-
@@ -119,7 +121,7 @@ https://newsdeliver.vercel.app
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/news?page=1' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-
 - **요청 실패**: GET /api/v1/news (net::ERR_FAILED)
 
-### `/global-news` (2.1초 · 두 번 확인)
+### `/global-news` (2.6초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/health' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fet
 - **요청 실패**: GET /health (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/global-news?page=1' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode 
@@ -127,7 +129,7 @@ https://newsdeliver.vercel.app
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/global-news?page=1' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode 
 - **요청 실패**: GET /api/v1/global-news (net::ERR_FAILED)
 
-### `/search` (2.5초 · 두 번 확인)
+### `/search` (2.6초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/health' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fet
 - **요청 실패**: GET /health (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/search?' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors
@@ -135,17 +137,19 @@ https://newsdeliver.vercel.app
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/search?' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors
 - **요청 실패**: GET /api/v1/search (net::ERR_FAILED)
 
-### `/about` (2.0초 · 두 번 확인)
+### `/about` (2.3초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/health' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fet
 - **요청 실패**: GET /health (net::ERR_FAILED)
 
-### `/subscribe` (2.1초 · 두 번 확인)
+### `/subscribe` (2.3초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/health' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fet
 - **요청 실패**: GET /health (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/subscribe' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-co
 - **요청 실패**: GET /api/v1/subscribe (net::ERR_FAILED)
+- **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/subscribe' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-co
+- **요청 실패**: GET /api/v1/subscribe (net::ERR_FAILED)
 
-### `/login` (2.5초 · 두 번 확인)
+### `/login` (2.6초 · 두 번 확인)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/health' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fet
 - **요청 실패**: GET /health (net::ERR_FAILED)
 - **콘솔 에러**: Access to fetch at 'https://newsdeliver.onrender.com/api/v1/auth/providers' from origin 'https://newsdeliver.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to '
