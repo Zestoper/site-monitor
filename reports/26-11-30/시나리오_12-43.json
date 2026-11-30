@@ -1,0 +1,79 @@
+[
+  {
+    "site": "가전무쌍",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "제품 검색",
+        "result": "fail",
+        "detail": "HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요. 결과 0개"
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  },
+  {
+    "site": "Persona",
+    "steps": [
+      {
+        "name": "서버 깨우기",
+        "result": "fail",
+        "detail": "2분 안에 응답 없음"
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  },
+  {
+    "site": "Moodiary",
+    "steps": [
+      {
+        "name": "서버 깨우기",
+        "result": "fail",
+        "detail": "2분 안에 응답 없음"
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  },
+  {
+    "site": "Neatly",
+    "steps": [
+      {
+        "name": "서버 깨우기",
+        "result": "fail",
+        "detail": "2분 안에 응답 없음"
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  },
+  {
+    "site": "ClearWay",
+    "steps": [
+      {
+        "name": "서버 깨우기",
+        "result": "fail",
+        "detail": "2분 안에 응답 없음"
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  },
+  {
+    "site": "NewsDeliver",
+    "steps": [
+      {
+        "name": "서버 깨우기",
+        "result": "fail",
+        "detail": "2분 안에 응답 없음"
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  }
+]
