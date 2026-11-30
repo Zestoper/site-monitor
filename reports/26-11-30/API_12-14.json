@@ -1,0 +1,267 @@
+[
+  {
+    "site": "가전무쌍",
+    "backend": "https://appliance-trend-insight.onrender.com",
+    "checked": [
+      {
+        "path": "/api/insights/rag-status",
+        "status": 200,
+        "ms": 867
+      },
+      {
+        "path": "/api/naver/products",
+        "status": 503,
+        "ms": 2363
+      },
+      {
+        "path": "/api/best-price",
+        "status": 500,
+        "ms": 2304
+      },
+      {
+        "path": "/api/naver/news",
+        "status": 200,
+        "ms": 892
+      },
+      {
+        "path": "/api/naver/datalab",
+        "status": 200,
+        "ms": 61
+      },
+      {
+        "path": "/api/youtube/search",
+        "status": 200,
+        "ms": 126
+      },
+      {
+        "path": "/api/ppomppu",
+        "status": 200,
+        "ms": 756
+      },
+      {
+        "path": "/api/naver/product-image",
+        "status": 500,
+        "ms": 2336
+      },
+      {
+        "path": "/api/auth/me",
+        "status": 200,
+        "ms": 2644
+      },
+      {
+        "path": "/api/admin/pending-users",
+        "status": 200,
+        "ms": 444
+      },
+      {
+        "path": "/api/admin/b2b-users",
+        "status": 200,
+        "ms": 438
+      },
+      {
+        "path": "/api/user/me",
+        "status": 200,
+        "ms": 2674
+      },
+      {
+        "path": "/api/user/summary",
+        "status": 200,
+        "ms": 1927
+      },
+      {
+        "path": "/api/user/alerts",
+        "status": 200,
+        "ms": 798
+      },
+      {
+        "path": "/api/timing",
+        "status": 200,
+        "ms": 2590
+      },
+      {
+        "path": "/api/trend",
+        "status": 200,
+        "ms": 250
+      },
+      {
+        "path": "/api/user-reviews",
+        "status": 200,
+        "ms": 842
+      },
+      {
+        "path": "/api/price-position",
+        "status": 200,
+        "ms": 1254
+      },
+      {
+        "path": "/api/b2b/price-monitor",
+        "status": 200,
+        "ms": 889
+      },
+      {
+        "path": "/api/b2b/product-price",
+        "status": 503,
+        "ms": 2827
+      },
+      {
+        "path": "/api/b2b/product-search",
+        "status": 503,
+        "ms": 2453
+      },
+      {
+        "path": "/api/b2b/public-data-status",
+        "status": 200,
+        "ms": 8288
+      },
+      {
+        "path": "/",
+        "status": 200,
+        "ms": 55
+      }
+    ],
+    "skipped": [
+      "/api/category (필수 값 모름)",
+      "/api/auth/password-reset/check (제외 목록)",
+      "/api/recommend (제외 목록)",
+      "/api/report (제외 목록)",
+      "/api/ai-analysis (제외 목록)",
+      "/api/ai-compare (제외 목록)",
+      "/api/b2b/export-report (제외 목록)",
+      "/api/b2b/search-analysis (제외 목록)",
+      "/api/b2b/backtest (제외 목록)",
+      "/api/b2b/backtest-weather (제외 목록)",
+      "/api/auth/{provider}/login (경로 값 못 찾음)",
+      "/api/auth/{provider}/callback (제외 목록)"
+    ],
+    "issues": [
+      {
+        "path": "/api/naver/products?query=%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요."
+      },
+      {
+        "path": "/api/best-price?query=%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 500 Internal Server Error"
+      },
+      {
+        "path": "/api/naver/product-image?query=%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 500 Internal Server Error"
+      },
+      {
+        "path": "/api/b2b/product-price?title=LG+%ED%9C%98%EC%84%BC+%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요."
+      },
+      {
+        "path": "/api/b2b/product-search?q=%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요."
+      }
+    ],
+    "warnings": [],
+    "wake": {
+      "ok": true,
+      "ms": 137
+    },
+    "auth": "성공",
+    "fresh": [
+      {
+        "name": "가격 수집",
+        "bad": false,
+        "detail": "마지막 2026-11-29 (1일 전)"
+      },
+      {
+        "name": "기상청 날씨",
+        "bad": false,
+        "detail": "마지막 2026-11-28 (2일 전)"
+      },
+      {
+        "name": "에어코리아 미세먼지",
+        "bad": false,
+        "detail": "마지막 2026-11-29 (1일 전)"
+      }
+    ]
+  },
+  {
+    "site": "Persona",
+    "backend": "https://persona-5x3w.onrender.com",
+    "checked": [],
+    "skipped": [],
+    "issues": [
+      {
+        "path": "https://persona-5x3w.onrender.com/health",
+        "detail": "서버가 2분 안에 깨어나지 않음"
+      }
+    ],
+    "warnings": [],
+    "wake": {
+      "ok": false,
+      "ms": 121982
+    }
+  },
+  {
+    "site": "Moodiary",
+    "backend": "https://moodiary-0she.onrender.com",
+    "checked": [],
+    "skipped": [],
+    "issues": [
+      {
+        "path": "https://moodiary-0she.onrender.com/health",
+        "detail": "서버가 2분 안에 깨어나지 않음"
+      }
+    ],
+    "warnings": [],
+    "wake": {
+      "ok": false,
+      "ms": 122065
+    }
+  },
+  {
+    "site": "Neatly",
+    "backend": "https://neatly-backend-xzdm.onrender.com",
+    "checked": [],
+    "skipped": [],
+    "issues": [
+      {
+        "path": "https://neatly-backend-xzdm.onrender.com/health",
+        "detail": "서버가 2분 안에 깨어나지 않음"
+      }
+    ],
+    "warnings": [],
+    "wake": {
+      "ok": false,
+      "ms": 121955
+    }
+  },
+  {
+    "site": "ClearWay",
+    "backend": "https://clearway-3z2c.onrender.com",
+    "checked": [],
+    "skipped": [],
+    "issues": [
+      {
+        "path": "https://clearway-3z2c.onrender.com/health",
+        "detail": "서버가 2분 안에 깨어나지 않음"
+      }
+    ],
+    "warnings": [],
+    "wake": {
+      "ok": false,
+      "ms": 121937
+    }
+  },
+  {
+    "site": "NewsDeliver",
+    "backend": "https://newsdeliver.onrender.com",
+    "checked": [],
+    "skipped": [],
+    "issues": [
+      {
+        "path": "https://newsdeliver.onrender.com/health",
+        "detail": "서버가 2분 안에 깨어나지 않음"
+      }
+    ],
+    "warnings": [],
+    "wake": {
+      "ok": false,
+      "ms": 121891
+    }
+  }
+]

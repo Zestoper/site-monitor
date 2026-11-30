@@ -1,4 +1,4 @@
-# API 전체 점검 (2026-11-29 23:06 KST)
+# API 전체 점검 (2026-11-30 12:14 KST)
 
 **문제 10건** · 주의 0건
 
@@ -14,11 +14,11 @@
 ## 가전무쌍
 https://appliance-trend-insight.onrender.com
 
-- ❌ `/api/naver/products?query=%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 503 상품 정보를 가져오는 다나와가 점검 중이에요. 잠시 후 다시 시도해 주세요.
+- ❌ `/api/naver/products?query=%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요.
 - ❌ `/api/best-price?query=%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 500 Internal Server Error
 - ❌ `/api/naver/product-image?query=%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 500 Internal Server Error
-- ❌ `/api/b2b/product-price?title=LG+%ED%9C%98%EC%84%BC+%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 503 상품 정보를 가져오는 다나와가 점검 중이에요. 잠시 후 다시 시도해 주세요.
-- ❌ `/api/b2b/product-search?q=%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 503 상품 정보를 가져오는 다나와가 점검 중이에요. 잠시 후 다시 시도해 주세요.
+- ❌ `/api/b2b/product-price?title=LG+%ED%9C%98%EC%84%BC+%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요.
+- ❌ `/api/b2b/product-search?q=%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요.
 
 ## Persona
 https://persona-5x3w.onrender.com
@@ -49,9 +49,9 @@ https://newsdeliver.onrender.com
 
 | 사이트 | 항목 | 상태 |
 |---|---|---|
-| 가전무쌍 | 가격 수집 | ✅ 마지막 2026-11-28 (1일 전) |
-| 가전무쌍 | 기상청 날씨 | ✅ 마지막 2026-11-27 (2일 전) |
-| 가전무쌍 | 에어코리아 미세먼지 | ✅ 마지막 2026-11-28 (1일 전) |
+| 가전무쌍 | 가격 수집 | ✅ 마지막 2026-11-29 (1일 전) |
+| 가전무쌍 | 기상청 날씨 | ✅ 마지막 2026-11-28 (2일 전) |
+| 가전무쌍 | 에어코리아 미세먼지 | ✅ 마지막 2026-11-29 (1일 전) |
 
 <details><summary>건너뛴 API 목록</summary>
 
