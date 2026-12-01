@@ -54,7 +54,7 @@
     {
       "id": "neatly",
       "name": "Neatly",
-      "url": "https://neatly-wheat.vercel.app",
+      "url": "https://neatly.junyoungp.dev",
       "backend": "https://neatly-backend-xzdm.onrender.com",
       "health": "https://neatly-backend-xzdm.onrender.com/health",
       "pages": ["/", "/login", "/register", "/plans"],
@@ -82,7 +82,7 @@
     {
       "id": "newsdeliver",
       "name": "NewsDeliver",
-      "url": "https://newsdeliver.vercel.app",
+      "url": "https://news.junyoungp.dev",
       "backend": "https://newsdeliver.onrender.com",
       "health": "https://newsdeliver.onrender.com/health",
       "pages": ["/", "/news", "/global-news", "/search", "/about", "/subscribe", "/login"],
