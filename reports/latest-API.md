@@ -1,4 +1,4 @@
-# API 전체 점검 (2026-12-01 14:31 KST)
+# API 전체 점검 (2026-12-01 19:17 KST)
 
 **문제 5건** · 주의 0건
 
@@ -12,7 +12,7 @@
 | NewsDeliver | ✅ | 41개 | 0 | 18 | 성공 |
 
 ## 가전무쌍
-https://appliance-trend-insight.onrender.com
+https://api-gajeon.junyoungp.dev
 
 - ❌ `/api/naver/products?query=%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요.
 - ❌ `/api/best-price?query=%EC%97%90%EC%96%B4%EC%BB%A8` HTTP 500 Internal Server Error
@@ -27,8 +27,8 @@ https://appliance-trend-insight.onrender.com
 | 가전무쌍 | 가격 수집 | ✅ 마지막 2026-11-30 (1일 전) |
 | 가전무쌍 | 기상청 날씨 | ✅ 마지막 2026-11-29 (2일 전) |
 | 가전무쌍 | 에어코리아 미세먼지 | ✅ 마지막 2026-12-01 (0일 전) |
-| NewsDeliver | 국내 뉴스 수집 | ✅ 가장 최근 기사 0.6시간 전 |
-| NewsDeliver | 해외 뉴스 수집 | ✅ 가장 최근 기사 0.6시간 전 |
+| NewsDeliver | 국내 뉴스 수집 | ✅ 가장 최근 기사 0.4시간 전 |
+| NewsDeliver | 해외 뉴스 수집 | ✅ 가장 최근 기사 0.4시간 전 |
 
 <details><summary>건너뛴 API 목록</summary>
 
