@@ -12,9 +12,9 @@
     {
       "id": "gajeon",
       "name": "가전무쌍",
-      "url": "https://appliance-trend-insight.vercel.app",
-      "backend": "https://appliance-trend-insight.onrender.com",
-      "health": "https://appliance-trend-insight.onrender.com/",
+      "url": "https://gajeon.junyoungp.dev",
+      "backend": "https://api-gajeon.junyoungp.dev",
+      "health": "https://api-gajeon.junyoungp.dev/",
       "pages": ["/", "/login", "/signup", "/b2b/pricing"],
       "login": { "path": "/login" },
       "authPages": ["/home", "/b2b", "/b2b/analysis", "/trend", "/timing", "/compare", "/recommend", "/chat", "/mypage"],
@@ -26,9 +26,9 @@
     {
       "id": "persona",
       "name": "Persona",
-      "url": "https://persona-peach-rho.vercel.app",
-      "backend": "https://persona-5x3w.onrender.com",
-      "health": "https://persona-5x3w.onrender.com/health",
+      "url": "https://persona.junyoungp.dev",
+      "backend": "https://api-persona.junyoungp.dev",
+      "health": "https://api-persona.junyoungp.dev/health",
       "pages": ["/", "/marketplace", "/pricing", "/login", "/register"],
       "login": { "path": "/login" },
       "authPages": ["/my", "/favorites", "/conversations", "/collections", "/create", "/profile"],
@@ -40,7 +40,7 @@
     {
       "id": "moodiary",
       "name": "Moodiary",
-      "url": "https://moodiary-five.vercel.app",
+      "url": "https://moodiary.junyoungp.dev",
       "backend": "https://moodiary-0she.onrender.com",
       "health": "https://moodiary-0she.onrender.com/health",
       "pages": ["/login"],
@@ -69,7 +69,7 @@
     {
       "id": "clearway",
       "name": "ClearWay",
-      "url": "https://clear-way-drab.vercel.app",
+      "url": "https://clearway.junyoungp.dev",
       "backend": "https://clearway-3z2c.onrender.com",
       "health": "https://clearway-3z2c.onrender.com/health",
       "pages": ["/"],
