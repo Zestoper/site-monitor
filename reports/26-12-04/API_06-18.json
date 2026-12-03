@@ -1,0 +1,881 @@
+[
+  {
+    "site": "가전무쌍",
+    "backend": "https://api-gajeon.junyoungp.dev",
+    "checked": [
+      {
+        "path": "/api/insights/rag-status",
+        "status": 200,
+        "ms": 948
+      },
+      {
+        "path": "/api/naver/products",
+        "status": 503,
+        "ms": 2326
+      },
+      {
+        "path": "/api/best-price",
+        "status": 500,
+        "ms": 2347
+      },
+      {
+        "path": "/api/naver/news",
+        "status": 200,
+        "ms": 1020
+      },
+      {
+        "path": "/api/naver/datalab",
+        "status": 200,
+        "ms": 116
+      },
+      {
+        "path": "/api/youtube/search",
+        "status": 200,
+        "ms": 211
+      },
+      {
+        "path": "/api/ppomppu",
+        "status": 200,
+        "ms": 783
+      },
+      {
+        "path": "/api/naver/product-image",
+        "status": 500,
+        "ms": 2485
+      },
+      {
+        "path": "/api/auth/me",
+        "status": 200,
+        "ms": 2591
+      },
+      {
+        "path": "/api/admin/pending-users",
+        "status": 200,
+        "ms": 494
+      },
+      {
+        "path": "/api/admin/b2b-users",
+        "status": 200,
+        "ms": 466
+      },
+      {
+        "path": "/api/user/me",
+        "status": 200,
+        "ms": 2577
+      },
+      {
+        "path": "/api/user/summary",
+        "status": 200,
+        "ms": 1894
+      },
+      {
+        "path": "/api/user/alerts",
+        "status": 200,
+        "ms": 831
+      },
+      {
+        "path": "/api/timing",
+        "status": 200,
+        "ms": 2489
+      },
+      {
+        "path": "/api/trend",
+        "status": 200,
+        "ms": 322
+      },
+      {
+        "path": "/api/user-reviews",
+        "status": 200,
+        "ms": 848
+      },
+      {
+        "path": "/api/price-position",
+        "status": 200,
+        "ms": 1199
+      },
+      {
+        "path": "/api/b2b/price-monitor",
+        "status": 200,
+        "ms": 904
+      },
+      {
+        "path": "/api/b2b/product-price",
+        "status": 503,
+        "ms": 2993
+      },
+      {
+        "path": "/api/b2b/product-search",
+        "status": 503,
+        "ms": 2500
+      },
+      {
+        "path": "/api/b2b/public-data-status",
+        "status": 200,
+        "ms": 8770
+      },
+      {
+        "path": "/",
+        "status": 200,
+        "ms": 254
+      }
+    ],
+    "skipped": [
+      "/api/category (필수 값 모름)",
+      "/api/auth/password-reset/check (제외 목록)",
+      "/api/recommend (제외 목록)",
+      "/api/report (제외 목록)",
+      "/api/ai-analysis (제외 목록)",
+      "/api/ai-compare (제외 목록)",
+      "/api/b2b/export-report (제외 목록)",
+      "/api/b2b/search-analysis (제외 목록)",
+      "/api/b2b/backtest (제외 목록)",
+      "/api/b2b/backtest-weather (제외 목록)",
+      "/api/auth/{provider}/login (경로 값 못 찾음)",
+      "/api/auth/{provider}/callback (제외 목록)"
+    ],
+    "issues": [
+      {
+        "path": "/api/naver/products?query=%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요."
+      },
+      {
+        "path": "/api/best-price?query=%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 500 Internal Server Error"
+      },
+      {
+        "path": "/api/naver/product-image?query=%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 500 Internal Server Error"
+      },
+      {
+        "path": "/api/b2b/product-price?title=LG+%ED%9C%98%EC%84%BC+%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요."
+      },
+      {
+        "path": "/api/b2b/product-search?q=%EC%97%90%EC%96%B4%EC%BB%A8",
+        "detail": "HTTP 503 상품 검색이 잠시 느려요. 잠시 후 다시 시도해 주세요."
+      }
+    ],
+    "warnings": [],
+    "wake": {
+      "ok": true,
+      "ms": 253
+    },
+    "auth": "성공",
+    "fresh": [
+      {
+        "name": "가격 수집",
+        "bad": false,
+        "detail": "마지막 2026-12-03 (1일 전)"
+      },
+      {
+        "name": "기상청 날씨",
+        "bad": false,
+        "detail": "마지막 2026-12-02 (2일 전)"
+      },
+      {
+        "name": "에어코리아 미세먼지",
+        "bad": false,
+        "detail": "마지막 2026-12-04 (0일 전)"
+      }
+    ]
+  },
+  {
+    "site": "Persona",
+    "backend": "https://api-persona.junyoungp.dev",
+    "checked": [
+      {
+        "path": "/api/v1/auth/me",
+        "status": 200,
+        "ms": 1221
+      },
+      {
+        "path": "/api/v1/personas/me",
+        "status": 200,
+        "ms": 813
+      },
+      {
+        "path": "/api/v1/personas/public",
+        "status": 200,
+        "ms": 585
+      },
+      {
+        "path": "/api/v1/favorites",
+        "status": 200,
+        "ms": 461
+      },
+      {
+        "path": "/api/v1/favorites/ids",
+        "status": 200,
+        "ms": 443
+      },
+      {
+        "path": "/api/v1/conversations/me",
+        "status": 200,
+        "ms": 742
+      },
+      {
+        "path": "/api/v1/admin/stats",
+        "status": 403,
+        "ms": 305
+      },
+      {
+        "path": "/api/v1/admin/users",
+        "status": 403,
+        "ms": 307
+      },
+      {
+        "path": "/api/v1/admin/personas",
+        "status": 403,
+        "ms": 294
+      },
+      {
+        "path": "/api/v1/admin/reports",
+        "status": 403,
+        "ms": 496
+      },
+      {
+        "path": "/health",
+        "status": 200,
+        "ms": 98
+      },
+      {
+        "path": "/",
+        "status": 200,
+        "ms": 116
+      },
+      {
+        "path": "/api/v1/personas/{persona_id}",
+        "status": 200,
+        "ms": 552
+      },
+      {
+        "path": "/api/v1/personas/{persona_id}/lore",
+        "status": 200,
+        "ms": 582
+      }
+    ],
+    "skipped": [
+      "/api/v1/auth/password-reset/check (제외 목록)",
+      "/api/v1/collections (제외 목록)",
+      "/api/v1/auth/{provider}/login (경로 값 못 찾음)",
+      "/api/v1/auth/{provider}/callback (제외 목록)",
+      "/api/v1/collections/{collection_id} (제외 목록)"
+    ],
+    "issues": [],
+    "warnings": [],
+    "wake": {
+      "ok": true,
+      "ms": 238
+    },
+    "auth": "성공"
+  },
+  {
+    "site": "Moodiary",
+    "backend": "https://moodiary-0she.onrender.com",
+    "checked": [
+      {
+        "path": "/api/auth/me",
+        "status": 200,
+        "ms": 1889
+      },
+      {
+        "path": "/api/diary/",
+        "status": 200,
+        "ms": 1150
+      },
+      {
+        "path": "/api/chat/history",
+        "status": 200,
+        "ms": 1001
+      },
+      {
+        "path": "/api/consult/",
+        "status": 200,
+        "ms": 980
+      },
+      {
+        "path": "/api/music/recommend",
+        "status": 200,
+        "ms": 939
+      },
+      {
+        "path": "/api/admin/stats",
+        "status": 403,
+        "ms": 814
+      },
+      {
+        "path": "/api/admin/users",
+        "status": 403,
+        "ms": 804
+      },
+      {
+        "path": "/api/admin/ai-usage",
+        "status": 403,
+        "ms": 804
+      },
+      {
+        "path": "/",
+        "status": 200,
+        "ms": 101
+      },
+      {
+        "path": "/health",
+        "status": 200,
+        "ms": 115
+      },
+      {
+        "path": "/api/diary/{diary_id}",
+        "status": 200,
+        "ms": 992
+      }
+    ],
+    "skipped": [
+      "/api/report/monthly (제외 목록)",
+      "/api/report/recap (제외 목록)",
+      "/api/payment/packages (제외 목록)",
+      "/api/payment/history (제외 목록)",
+      "/api/admin/payments (제외 목록)",
+      "/api/auth/{provider}/login (경로 값 못 찾음)",
+      "/api/auth/{provider}/callback (제외 목록)",
+      "/api/consult/{consult_id} (경로 값 못 찾음)"
+    ],
+    "issues": [],
+    "warnings": [],
+    "wake": {
+      "ok": true,
+      "ms": 355
+    },
+    "auth": "성공"
+  },
+  {
+    "site": "Neatly",
+    "backend": "https://neatly-backend-xzdm.onrender.com",
+    "checked": [
+      {
+        "path": "/health",
+        "status": 200,
+        "ms": 265
+      },
+      {
+        "path": "/documents",
+        "status": 200,
+        "ms": 2626
+      },
+      {
+        "path": "/documents/trash",
+        "status": 200,
+        "ms": 842
+      },
+      {
+        "path": "/users/search",
+        "status": 200,
+        "ms": 604
+      },
+      {
+        "path": "/folders",
+        "status": 200,
+        "ms": 633
+      },
+      {
+        "path": "/auth/me",
+        "status": 200,
+        "ms": 453
+      },
+      {
+        "path": "/emails",
+        "status": 400,
+        "ms": 579
+      },
+      {
+        "path": "/tags",
+        "status": 200,
+        "ms": 604
+      },
+      {
+        "path": "/email-filters",
+        "status": 200,
+        "ms": 595
+      },
+      {
+        "path": "/search",
+        "status": 200,
+        "ms": 480
+      },
+      {
+        "path": "/briefing/date",
+        "status": 200,
+        "ms": 725
+      },
+      {
+        "path": "/chat/rooms",
+        "status": 200,
+        "ms": 582
+      },
+      {
+        "path": "/chat/contacts",
+        "status": 200,
+        "ms": 605
+      },
+      {
+        "path": "/friends",
+        "status": 200,
+        "ms": 600
+      },
+      {
+        "path": "/calendar/events",
+        "status": 200,
+        "ms": 1337
+      },
+      {
+        "path": "/calendar/events/today",
+        "status": 200,
+        "ms": 995
+      },
+      {
+        "path": "/calendar/suggestions",
+        "status": 200,
+        "ms": 858
+      },
+      {
+        "path": "/documents/{document_id}",
+        "status": 200,
+        "ms": 967
+      }
+    ],
+    "skipped": [
+      "/auth/gmail (제외 목록)",
+      "/auth/gmail/callback (제외 목록)",
+      "/briefing/today (제외 목록)",
+      "/emails/sync/status (제외 목록)",
+      "/auth/social/{provider}/login (경로 값 못 찾음)",
+      "/auth/social/{provider}/callback (제외 목록)",
+      "/emails/{message_id} (경로 값 못 찾음)",
+      "/chat/rooms/{room_id}/messages (경로 값 못 찾음)",
+      "/chat/rooms/{room_id}/read-status (경로 값 못 찾음)"
+    ],
+    "issues": [],
+    "warnings": [],
+    "wake": {
+      "ok": true,
+      "ms": 292
+    },
+    "auth": "성공"
+  },
+  {
+    "site": "ClearWay",
+    "backend": "https://clearway-3z2c.onrender.com",
+    "checked": [
+      {
+        "path": "/api/v1/health",
+        "status": 200,
+        "ms": 307
+      },
+      {
+        "path": "/api/v1/auth/me",
+        "status": 200,
+        "ms": 367
+      },
+      {
+        "path": "/api/v1/users/me",
+        "status": 200,
+        "ms": 352
+      },
+      {
+        "path": "/api/v1/users/me/newsletter",
+        "status": 200,
+        "ms": 371
+      },
+      {
+        "path": "/api/v1/users/me/email-notifications",
+        "status": 200,
+        "ms": 345
+      },
+      {
+        "path": "/api/v1/flights",
+        "status": 200,
+        "ms": 842
+      },
+      {
+        "path": "/api/v1/bookings/me",
+        "status": 200,
+        "ms": 985
+      },
+      {
+        "path": "/api/v1/admin/stats",
+        "status": 403,
+        "ms": 370
+      },
+      {
+        "path": "/api/v1/admin/flights",
+        "status": 403,
+        "ms": 324
+      },
+      {
+        "path": "/api/v1/admin/members",
+        "status": 403,
+        "ms": 504
+      },
+      {
+        "path": "/api/v1/admin/bookings",
+        "status": 403,
+        "ms": 329
+      },
+      {
+        "path": "/api/v1/admin/revenue-stats",
+        "status": 403,
+        "ms": 377
+      },
+      {
+        "path": "/api/v1/admin/newsletter",
+        "status": 403,
+        "ms": 330
+      },
+      {
+        "path": "/api/v1/admin/newsletter/subscribers",
+        "status": 403,
+        "ms": 354
+      },
+      {
+        "path": "/api/v1/admin/popular-routes",
+        "status": 403,
+        "ms": 323
+      },
+      {
+        "path": "/api/v1/notices",
+        "status": 200,
+        "ms": 347
+      },
+      {
+        "path": "/api/v1/cs/faqs",
+        "status": 200,
+        "ms": 327
+      },
+      {
+        "path": "/api/v1/cs/inquiries",
+        "status": 403,
+        "ms": 369
+      },
+      {
+        "path": "/api/v1/cs/inquiries/me",
+        "status": 200,
+        "ms": 389
+      },
+      {
+        "path": "/api/v1/nextrip/plans",
+        "status": 200,
+        "ms": 424
+      },
+      {
+        "path": "/api/v1/chat/rooms",
+        "status": 403,
+        "ms": 339
+      },
+      {
+        "path": "/api/v1/chat/rooms/mine",
+        "status": 200,
+        "ms": 455
+      },
+      {
+        "path": "/api/v1/reviews",
+        "status": 200,
+        "ms": 334
+      },
+      {
+        "path": "/api/v1/reviews/me",
+        "status": 200,
+        "ms": 439
+      },
+      {
+        "path": "/api/v1/flight-status",
+        "status": 200,
+        "ms": 2712
+      },
+      {
+        "path": "/health",
+        "status": 200,
+        "ms": 121
+      },
+      {
+        "path": "/api/v1/flights/{flight_id}",
+        "status": 200,
+        "ms": 364
+      },
+      {
+        "path": "/api/v1/bookings/{booking_ref}",
+        "status": 200,
+        "ms": 489
+      },
+      {
+        "path": "/api/v1/nextrip/plans/{plan_id}",
+        "status": 200,
+        "ms": 411
+      }
+    ],
+    "skipped": [
+      "/api/v1/bookings/lookup (제외 목록)",
+      "/api/v1/admin/flight-sync/status (제외 목록)",
+      "/api/v1/auth/{provider}/login (경로 값 못 찾음)",
+      "/api/v1/auth/{provider}/callback (제외 목록)",
+      "/api/v1/flights/{flight_id}/seats (필수 값 모름)",
+      "/api/v1/notices/{notice_id} (경로 값 못 찾음)",
+      "/api/v1/chat/rooms/{room_id}/messages (경로 값 못 찾음)"
+    ],
+    "issues": [],
+    "warnings": [],
+    "wake": {
+      "ok": true,
+      "ms": 272
+    },
+    "auth": "성공"
+  },
+  {
+    "site": "NewsDeliver",
+    "backend": "https://newsdeliver.onrender.com",
+    "checked": [
+      {
+        "path": "/",
+        "status": 200,
+        "ms": 4284
+      },
+      {
+        "path": "/admin",
+        "status": 200,
+        "ms": 726
+      },
+      {
+        "path": "/login",
+        "status": 200,
+        "ms": 799
+      },
+      {
+        "path": "/signup",
+        "status": 200,
+        "ms": 628
+      },
+      {
+        "path": "/subscribe",
+        "status": 200,
+        "ms": 2211
+      },
+      {
+        "path": "/mypage",
+        "status": 200,
+        "ms": 2377
+      },
+      {
+        "path": "/news",
+        "status": 200,
+        "ms": 2090
+      },
+      {
+        "path": "/global-news",
+        "status": 200,
+        "ms": 1674
+      },
+      {
+        "path": "/search",
+        "status": 200,
+        "ms": 1843
+      },
+      {
+        "path": "/about",
+        "status": 200,
+        "ms": 634
+      },
+      {
+        "path": "/contact",
+        "status": 200,
+        "ms": 629
+      },
+      {
+        "path": "/categories",
+        "status": 200,
+        "ms": 635
+      },
+      {
+        "path": "/api/age-news",
+        "status": 200,
+        "ms": 873
+      },
+      {
+        "path": "/api/market",
+        "status": 200,
+        "ms": 1695
+      },
+      {
+        "path": "/api/users",
+        "status": 200,
+        "ms": 1151
+      },
+      {
+        "path": "/api/news",
+        "status": 200,
+        "ms": 3377
+      },
+      {
+        "path": "/press/signup",
+        "status": 200,
+        "ms": 639
+      },
+      {
+        "path": "/press/write",
+        "status": 200,
+        "ms": 1546
+      },
+      {
+        "path": "/press/news",
+        "status": 200,
+        "ms": 1380
+      },
+      {
+        "path": "/api/admin/newsletter-status",
+        "status": 200,
+        "ms": 624
+      },
+      {
+        "path": "/api/admin/subscribers",
+        "status": 200,
+        "ms": 1150
+      },
+      {
+        "path": "/api/admin/reports",
+        "status": 200,
+        "ms": 1140
+      },
+      {
+        "path": "/api/admin/press-members",
+        "status": 200,
+        "ms": 1150
+      },
+      {
+        "path": "/api/admin/stats",
+        "status": 200,
+        "ms": 2700
+      },
+      {
+        "path": "/api/chat/room",
+        "status": 200,
+        "ms": 1148
+      },
+      {
+        "path": "/api/chat/my-rooms",
+        "status": 200,
+        "ms": 1139
+      },
+      {
+        "path": "/api/chat/rooms",
+        "status": 200,
+        "ms": 1145
+      },
+      {
+        "path": "/api/chat/unread",
+        "status": 200,
+        "ms": 1316
+      },
+      {
+        "path": "/api/v1/auth/providers",
+        "status": 200,
+        "ms": 115
+      },
+      {
+        "path": "/api/v1/auth/me",
+        "status": 200,
+        "ms": 620
+      },
+      {
+        "path": "/api/v1/home",
+        "status": 200,
+        "ms": 3723
+      },
+      {
+        "path": "/api/v1/news",
+        "status": 200,
+        "ms": 2083
+      },
+      {
+        "path": "/api/v1/global-news",
+        "status": 200,
+        "ms": 1493
+      },
+      {
+        "path": "/api/v1/search",
+        "status": 200,
+        "ms": 1564
+      },
+      {
+        "path": "/api/v1/subscribe",
+        "status": 200,
+        "ms": 1662
+      },
+      {
+        "path": "/api/v1/mypage",
+        "status": 200,
+        "ms": 1836
+      },
+      {
+        "path": "/health",
+        "status": 200,
+        "ms": 97
+      },
+      {
+        "path": "/age-news/{group}",
+        "status": 200,
+        "ms": 1894
+      },
+      {
+        "path": "/api/news/{news_id}",
+        "status": 200,
+        "ms": 1143
+      },
+      {
+        "path": "/api/v1/news/{news_id}",
+        "status": 200,
+        "ms": 2585
+      },
+      {
+        "path": "/api/v1/age-news/{group}",
+        "status": 200,
+        "ms": 1259
+      }
+    ],
+    "skipped": [
+      "/auth/sso (제외 목록)",
+      "/logout (제외 목록)",
+      "/subscribe/payment/success (제외 목록)",
+      "/subscribe/payment/fail (제외 목록)",
+      "/verify-email (제외 목록)",
+      "/api/admin/fetch-status (제외 목록)",
+      "/api/v1/auth/password-reset/check (제외 목록)",
+      "/internal/jobs/fetch-news (제외 목록)",
+      "/internal/jobs/newsletter (제외 목록)",
+      "/oauth/{provider}/login (제외 목록)",
+      "/oauth/{provider} (제외 목록)",
+      "/oauth/{provider}/callback (제외 목록)",
+      "/news/{news_id} (경로 값 못 찾음)",
+      "/news/{news_id}/delete (제외 목록)",
+      "/news/{news_id}/comments (경로 값 못 찾음)",
+      "/press/edit/{news_id} (제외 목록)",
+      "/press/delete/{news_id} (제외 목록)",
+      "/api/chat/room/{room_id}/messages (경로 값 못 찾음)"
+    ],
+    "issues": [],
+    "warnings": [],
+    "wake": {
+      "ok": true,
+      "ms": 363
+    },
+    "auth": "성공",
+    "fresh": [
+      {
+        "name": "국내 뉴스 수집",
+        "bad": false,
+        "detail": "가장 최근 기사 0.4시간 전"
+      },
+      {
+        "name": "해외 뉴스 수집",
+        "bad": false,
+        "detail": "가장 최근 기사 0.4시간 전"
+      }
+    ]
+  }
+]
