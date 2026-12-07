@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-12-07 11:53",
+  "stamp": "2026-12-08 01:20",
   "total": 0,
   "results": [
     {
       "site": "가전무쌍",
       "wake": {
         "ok": true,
-        "ms": 239,
+        "ms": 253,
         "status": 200
       },
       "auth": {
@@ -17,79 +17,79 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 11614,
+          "ms": 8816,
           "issues": []
         },
         {
           "path": "/login",
           "status": 200,
-          "ms": 2043,
+          "ms": 2201,
           "issues": []
         },
         {
           "path": "/signup",
           "status": 200,
-          "ms": 2053,
+          "ms": 2073,
           "issues": []
         },
         {
           "path": "/b2b/pricing",
           "status": 200,
-          "ms": 2049,
+          "ms": 2078,
           "issues": []
         },
         {
           "path": "/home",
           "status": 200,
-          "ms": 5006,
+          "ms": 4895,
           "issues": []
         },
         {
           "path": "/b2b",
           "status": 200,
-          "ms": 4758,
+          "ms": 4783,
           "issues": []
         },
         {
           "path": "/b2b/analysis",
           "status": 200,
-          "ms": 4777,
+          "ms": 4903,
           "issues": []
         },
         {
           "path": "/trend",
           "status": 200,
-          "ms": 4966,
+          "ms": 4793,
           "issues": []
         },
         {
           "path": "/timing",
           "status": 200,
-          "ms": 5168,
+          "ms": 4919,
           "issues": []
         },
         {
           "path": "/compare",
           "status": 200,
-          "ms": 4969,
+          "ms": 4789,
           "issues": []
         },
         {
           "path": "/recommend",
           "status": 200,
-          "ms": 4953,
+          "ms": 4898,
           "issues": []
         },
         {
           "path": "/chat",
           "status": 200,
-          "ms": 4963,
+          "ms": 4903,
           "issues": []
         },
         {
           "path": "/mypage",
           "status": 200,
-          "ms": 4950,
+          "ms": 5592,
           "issues": []
         }
       ],
@@ -99,7 +99,7 @@
       "site": "Persona",
       "wake": {
         "ok": true,
-        "ms": 31283,
+        "ms": 32321,
         "status": 200
       },
       "auth": {
@@ -110,67 +110,67 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 2488,
+          "ms": 3298,
           "issues": []
         },
         {
           "path": "/marketplace",
           "status": 200,
-          "ms": 3020,
+          "ms": 2944,
           "issues": []
         },
         {
           "path": "/pricing",
           "status": 200,
-          "ms": 2351,
+          "ms": 2395,
           "issues": []
         },
         {
           "path": "/login",
           "status": 200,
-          "ms": 2372,
+          "ms": 2502,
           "issues": []
         },
         {
           "path": "/register",
           "status": 200,
-          "ms": 2444,
+          "ms": 2305,
           "issues": []
         },
         {
           "path": "/my",
           "status": 200,
-          "ms": 3152,
+          "ms": 3186,
           "issues": []
         },
         {
           "path": "/favorites",
           "status": 200,
-          "ms": 2851,
+          "ms": 3028,
           "issues": []
         },
         {
           "path": "/conversations",
           "status": 200,
-          "ms": 3241,
+          "ms": 3385,
           "issues": []
         },
         {
           "path": "/collections",
           "status": 200,
-          "ms": 4845,
+          "ms": 4814,
           "issues": []
         },
         {
           "path": "/create",
           "status": 200,
-          "ms": 2463,
+          "ms": 2500,
           "issues": []
         },
         {
           "path": "/profile",
           "status": 200,
-          "ms": 2439,
+          "ms": 2489,
           "issues": []
         }
       ],
@@ -180,7 +180,7 @@
       "site": "Moodiary",
       "wake": {
         "ok": true,
-        "ms": 41791,
+        "ms": 37529,
         "status": 200
       },
       "auth": {
@@ -191,49 +191,49 @@
         {
           "path": "/login",
           "status": 200,
-          "ms": 2874,
+          "ms": 2800,
           "issues": []
         },
         {
           "path": "/diary",
           "status": 200,
-          "ms": 4893,
+          "ms": 4727,
           "issues": []
         },
         {
           "path": "/calendar",
           "status": 200,
-          "ms": 3211,
+          "ms": 3184,
           "issues": []
         },
         {
           "path": "/chat",
           "status": 200,
-          "ms": 3446,
+          "ms": 3287,
           "issues": []
         },
         {
           "path": "/consult",
           "status": 200,
-          "ms": 3163,
+          "ms": 3670,
           "issues": []
         },
         {
           "path": "/recap",
           "status": 200,
-          "ms": 3275,
+          "ms": 3186,
           "issues": []
         },
         {
           "path": "/profile",
           "status": 200,
-          "ms": 3067,
+          "ms": 3189,
           "issues": []
         },
         {
           "path": "/payment",
           "status": 200,
-          "ms": 3302,
+          "ms": 3300,
           "issues": []
         }
       ],
@@ -243,7 +243,7 @@
       "site": "Neatly",
       "wake": {
         "ok": true,
-        "ms": 41339,
+        "ms": 41509,
         "status": 200
       },
       "auth": {
@@ -254,73 +254,73 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 2611,
+          "ms": 2818,
           "issues": []
         },
         {
           "path": "/login",
           "status": 200,
-          "ms": 2250,
+          "ms": 2289,
           "issues": []
         },
         {
           "path": "/register",
           "status": 200,
-          "ms": 2445,
+          "ms": 2276,
           "issues": []
         },
         {
           "path": "/plans",
           "status": 200,
-          "ms": 2241,
+          "ms": 2279,
           "issues": []
         },
         {
           "path": "/dashboard",
           "status": 200,
-          "ms": 6772,
+          "ms": 6794,
           "issues": []
         },
         {
           "path": "/documents",
           "status": 200,
-          "ms": 5257,
+          "ms": 5389,
           "issues": []
         },
         {
           "path": "/emails",
           "status": 200,
-          "ms": 4878,
+          "ms": 4624,
           "issues": []
         },
         {
           "path": "/calendar",
           "status": 200,
-          "ms": 5866,
+          "ms": 5910,
           "issues": []
         },
         {
           "path": "/insights",
           "status": 200,
-          "ms": 5171,
+          "ms": 4690,
           "issues": []
         },
         {
           "path": "/search",
           "status": 200,
-          "ms": 4650,
+          "ms": 5288,
           "issues": []
         },
         {
           "path": "/settings",
           "status": 200,
-          "ms": 4453,
+          "ms": 4489,
           "issues": []
         },
         {
           "path": "/trash",
           "status": 200,
-          "ms": 4043,
+          "ms": 4106,
           "issues": []
         }
       ],
@@ -330,7 +330,7 @@
       "site": "ClearWay",
       "wake": {
         "ok": true,
-        "ms": 31354,
+        "ms": 32523,
         "status": 200
       },
       "auth": {
@@ -340,7 +340,7 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 3308,
+          "ms": 3411,
           "issues": []
         }
       ],
@@ -350,7 +350,7 @@
       "site": "NewsDeliver",
       "wake": {
         "ok": true,
-        "ms": 26305,
+        "ms": 32405,
         "status": 200
       },
       "auth": {
@@ -361,50 +361,49 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 6880,
-          "issues": [],
-          "retried": true
+          "ms": 12735,
+          "issues": []
         },
         {
           "path": "/news",
           "status": 200,
-          "ms": 4961,
+          "ms": 4903,
           "issues": []
         },
         {
           "path": "/global-news",
           "status": 200,
-          "ms": 4247,
+          "ms": 4089,
           "issues": []
         },
         {
           "path": "/search",
           "status": 200,
-          "ms": 5572,
+          "ms": 4102,
           "issues": []
         },
         {
           "path": "/about",
           "status": 200,
-          "ms": 2241,
+          "ms": 2299,
           "issues": []
         },
         {
           "path": "/subscribe",
           "status": 200,
-          "ms": 3275,
+          "ms": 3106,
           "issues": []
         },
         {
           "path": "/login",
           "status": 200,
-          "ms": 2647,
+          "ms": 2577,
           "issues": []
         },
         {
           "path": "/mypage",
           "status": 200,
-          "ms": 6269,
+          "ms": 5646,
           "issues": []
         }
       ],
