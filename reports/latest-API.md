@@ -1,4 +1,4 @@
-# API 전체 점검 (2026-12-10 03:34 KST)
+# API 전체 점검 (2026-12-10 19:04 KST)
 
 **문제 없음** ✅ · 주의 1건
 
@@ -14,7 +14,7 @@
 ## 가전무쌍
 https://api-gajeon.junyoungp.dev
 
-- ⚠️ `/api/b2b/product-price` 느림 10.3초
+- ⚠️ `/api/b2b/product-price` 느림 10.9초
 
 ## 데이터 최신성
 
