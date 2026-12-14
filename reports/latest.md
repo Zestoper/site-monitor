@@ -1,20 +1,12 @@
-# 사이트 점검 리포트 (2026-12-14 04:32 KST)
+# 사이트 점검 리포트 (2026-12-14 18:41 KST)
 
-**문제 2건 발견**
+**문제 없음** ✅
 
 | 사이트 | 결과 | 서버 깨우기 | 로그인 |
 |---|---|---|---|
 | 가전무쌍 | ✅ | 0초 | 성공 |
-| Persona | ✅ | 31초 | 성공 |
-| Moodiary | ✅ | 41초 | 성공 |
-| Neatly | ❌ 2건 | 46초 | 성공 |
+| Persona | ✅ | 42초 | 성공 |
+| Moodiary | ✅ | 66초 | 성공 |
+| Neatly | ✅ | 41초 | 성공 |
 | ClearWay | ✅ | 36초 | 건너뜀 |
-| NewsDeliver | ✅ | 0초 | 성공 |
-
-## Neatly
-https://neatly.junyoungp.dev
-
-
-### `/calendar` (5.5초 · 두 번 확인)
-- **콘솔 에러**: Access to XMLHttpRequest at 'https://neatly-backend-xzdm.onrender.com/calendar/events?year=2026&month=12' from origin 'https://neatly.junyoungp.dev' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
-- **요청 실패**: GET /calendar/events (net::ERR_FAILED)
+| NewsDeliver | ✅ | 26초 | 성공 |
