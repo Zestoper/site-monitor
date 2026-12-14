@@ -1,0 +1,169 @@
+[
+  {
+    "site": "가전무쌍",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "제품 검색",
+        "result": "ok",
+        "detail": "30개 · 등급 0개"
+      },
+      {
+        "name": "분석",
+        "result": "ok",
+        "detail": "23초 · LG전자 휘센 오브제컬렉션 뷰2 2시리즈 FQ22FU2"
+      },
+      {
+        "name": "수요 예측",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "안전사고 TOP 3",
+        "result": "ok",
+        "detail": "98건"
+      },
+      {
+        "name": "날씨 카드",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "AI 리포트",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "이상한 값",
+        "result": "warn",
+        "detail": "응답에 \"+-0\" 포함"
+      }
+    ],
+    "failed": 0,
+    "warned": 1
+  },
+  {
+    "site": "Persona",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "캐릭터 목록",
+        "result": "ok",
+        "detail": "20개 · 츤데레 여자친구 아린"
+      },
+      {
+        "name": "AI 채팅",
+        "result": "ok",
+        "detail": "\"뭐, 별거 아니지만… 나는 츤데레 여자친구 아린, 겉은 차갑게, 속은 널…\""
+      },
+      {
+        "name": "테스트 대화 지우기",
+        "result": "ok",
+        "detail": ""
+      }
+    ],
+    "failed": 0,
+    "warned": 0
+  },
+  {
+    "site": "Moodiary",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "일기 쓰기",
+        "result": "ok",
+        "detail": "2초"
+      },
+      {
+        "name": "감정 분석",
+        "result": "ok",
+        "detail": "기쁨,설렘,감사 · 5점"
+      },
+      {
+        "name": "테스트 일기 삭제",
+        "result": "ok",
+        "detail": ""
+      }
+    ],
+    "failed": 0,
+    "warned": 0
+  },
+  {
+    "site": "Neatly",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "문서 업로드",
+        "result": "ok",
+        "detail": "3초"
+      },
+      {
+        "name": "AI 요약",
+        "result": "ok",
+        "detail": "\"자동 점검용 테스트 문서는 Neatly에 업로드된 문서가 AI 요약 기능…\""
+      },
+      {
+        "name": "테스트 문서 삭제",
+        "result": "ok",
+        "detail": ""
+      }
+    ],
+    "failed": 0,
+    "warned": 0
+  },
+  {
+    "site": "ClearWay",
+    "steps": [
+      {
+        "name": "서버 깨우기",
+        "result": "fail",
+        "detail": "2분 안에 응답 없음"
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  },
+  {
+    "site": "NewsDeliver",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "뉴스 목록",
+        "result": "ok",
+        "detail": "20개"
+      },
+      {
+        "name": "기사 열기",
+        "result": "ok",
+        "detail": "국민의힘, 국회 의사일정 전면 보이콧…서명운동·장외투쟁 돌입"
+      },
+      {
+        "name": "AI 요약",
+        "result": "ok",
+        "detail": ""
+      }
+    ],
+    "failed": 0,
+    "warned": 0
+  }
+]
