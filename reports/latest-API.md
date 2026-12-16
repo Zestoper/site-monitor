@@ -1,4 +1,4 @@
-# API 전체 점검 (2026-12-16 09:53 KST)
+# API 전체 점검 (2026-12-16 18:43 KST)
 
 **문제 없음** ✅ · 주의 0건
 
@@ -7,7 +7,7 @@
 | 가전무쌍 | ✅ | 26개 | 0 | 12 | 성공 |
 | Persona | ✅ | 14개 | 0 | 5 | 성공 |
 | Moodiary | ✅ | 11개 | 0 | 8 | 성공 |
-| Neatly | ✅ | 18개 | 0 | 9 | 성공 |
+| Neatly | ✅ | 18개 | 0 | 10 | 성공 |
 | ClearWay | ✅ | 29개 | 0 | 7 | 성공 |
 | NewsDeliver | ✅ | 41개 | 0 | 18 | 성공 |
 
@@ -18,8 +18,8 @@
 | 가전무쌍 | 가격 수집 | ✅ 마지막 2026-12-15 (1일 전) |
 | 가전무쌍 | 기상청 날씨 | ✅ 마지막 2026-12-14 (2일 전) |
 | 가전무쌍 | 에어코리아 미세먼지 | ✅ 마지막 2026-12-16 (0일 전) |
-| NewsDeliver | 국내 뉴스 수집 | ✅ 가장 최근 기사 0.5시간 전 |
-| NewsDeliver | 해외 뉴스 수집 | ✅ 가장 최근 기사 0.5시간 전 |
+| NewsDeliver | 국내 뉴스 수집 | ✅ 가장 최근 기사 0.3시간 전 |
+| NewsDeliver | 해외 뉴스 수집 | ✅ 가장 최근 기사 0.3시간 전 |
 
 <details><summary>건너뛴 API 목록</summary>
 
@@ -29,7 +29,7 @@
 
 **Moodiary**: /api/report/monthly (제외 목록) · /api/report/recap (제외 목록) · /api/payment/packages (제외 목록) · /api/payment/history (제외 목록) · /api/admin/payments (제외 목록) · /api/auth/{provider}/login (경로 값 못 찾음) · /api/auth/{provider}/callback (제외 목록) · /api/consult/{consult_id} (경로 값 못 찾음)
 
-**Neatly**: /auth/gmail (제외 목록) · /auth/gmail/callback (제외 목록) · /briefing/today (제외 목록) · /emails/sync/status (제외 목록) · /auth/social/{provider}/login (경로 값 못 찾음) · /auth/social/{provider}/callback (제외 목록) · /emails/{message_id} (경로 값 못 찾음) · /chat/rooms/{room_id}/messages (경로 값 못 찾음) · /chat/rooms/{room_id}/read-status (경로 값 못 찾음)
+**Neatly**: /register/check-email (필수 값 모름) · /auth/gmail (제외 목록) · /auth/gmail/callback (제외 목록) · /briefing/today (제외 목록) · /emails/sync/status (제외 목록) · /auth/social/{provider}/login (경로 값 못 찾음) · /auth/social/{provider}/callback (제외 목록) · /emails/{message_id} (경로 값 못 찾음) · /chat/rooms/{room_id}/messages (경로 값 못 찾음) · /chat/rooms/{room_id}/read-status (경로 값 못 찾음)
 
 **ClearWay**: /api/v1/bookings/lookup (제외 목록) · /api/v1/admin/flight-sync/status (제외 목록) · /api/v1/auth/{provider}/login (경로 값 못 찾음) · /api/v1/auth/{provider}/callback (제외 목록) · /api/v1/flights/{flight_id}/seats (필수 값 모름) · /api/v1/notices/{notice_id} (경로 값 못 찾음) · /api/v1/chat/rooms/{room_id}/messages (경로 값 못 찾음)
 
