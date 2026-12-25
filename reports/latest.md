@@ -1,4 +1,4 @@
-# 사이트 점검 리포트 (2026-12-25 10:48 KST)
+# 사이트 점검 리포트 (2026-12-25 20:48 KST)
 
 **문제 7건 발견**
 
@@ -6,28 +6,28 @@
 |---|---|---|---|
 | 가전무쌍 | ✅ | 0초 | 성공 |
 | Persona | ✅ | 41초 | 성공 |
-| Moodiary | ✅ | 36초 | 성공 |
+| Moodiary | ✅ | 60초 | 성공 |
 | Neatly | ✅ | 28초 | 성공 |
-| ClearWay | ✅ | 23초 | 건너뜀 |
-| NewsDeliver | ❌ 7건 | 0초 | ❌ 실패 |
+| ClearWay | ✅ | 26초 | 건너뜀 |
+| NewsDeliver | ❌ 7건 | 18초 | ❌ 실패 |
 
 ## NewsDeliver
 https://news.junyoungp.dev
 
 - **로그인 실패** (로그인 화면에서 넘어가지 않음)
 
-### `/` (3.8초 · 두 번 확인)
-- **API/리소스 실패**: GET 503 /api/v1/home
+### `/` (3.6초 · 두 번 확인)
 - **API/리소스 실패**: GET 503 /api/age-news
+- **API/리소스 실패**: GET 503 /api/v1/home
 
-### `/news` (3.7초 · 두 번 확인)
+### `/news` (3.8초 · 두 번 확인)
 - **API/리소스 실패**: GET 503 /api/v1/news
 
 ### `/global-news` (3.6초 · 두 번 확인)
 - **API/리소스 실패**: GET 503 /api/v1/global-news
 
-### `/search` (3.6초 · 두 번 확인)
+### `/search` (3.7초 · 두 번 확인)
 - **API/리소스 실패**: GET 503 /api/v1/search
 
-### `/subscribe` (3.6초 · 두 번 확인)
+### `/subscribe` (3.8초 · 두 번 확인)
 - **API/리소스 실패**: GET 503 /api/v1/subscribe
