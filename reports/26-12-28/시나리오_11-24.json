@@ -1,0 +1,139 @@
+[
+  {
+    "site": "가전무쌍",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "제품 검색",
+        "result": "fail",
+        "detail": "HTTP 404 Not Found 결과 0개"
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  },
+  {
+    "site": "Persona",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "캐릭터 목록",
+        "result": "ok",
+        "detail": "20개 · 츤데레 여자친구 아린"
+      },
+      {
+        "name": "AI 채팅",
+        "result": "ok",
+        "detail": "\"아린이라고 해. 겉은 차갑게 굴지만, 사실은 너를 챙겨줄 거라니까.…\""
+      },
+      {
+        "name": "테스트 대화 지우기",
+        "result": "ok",
+        "detail": ""
+      }
+    ],
+    "failed": 0,
+    "warned": 0
+  },
+  {
+    "site": "Moodiary",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "일기 쓰기",
+        "result": "ok",
+        "detail": "2초"
+      },
+      {
+        "name": "감정 분석",
+        "result": "ok",
+        "detail": "기쁨,설렘 · 5점"
+      },
+      {
+        "name": "테스트 일기 삭제",
+        "result": "ok",
+        "detail": ""
+      }
+    ],
+    "failed": 0,
+    "warned": 0
+  },
+  {
+    "site": "Neatly",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "문서 업로드",
+        "result": "ok",
+        "detail": "3초"
+      },
+      {
+        "name": "AI 요약",
+        "result": "ok",
+        "detail": "\"자동 점검용 테스트 문서는 Neatly에 문서를 업로드하면 AI가 핵심 …\""
+      },
+      {
+        "name": "테스트 문서 삭제",
+        "result": "ok",
+        "detail": ""
+      }
+    ],
+    "failed": 0,
+    "warned": 0
+  },
+  {
+    "site": "ClearWay",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "ok",
+        "detail": ""
+      },
+      {
+        "name": "항공편 검색",
+        "result": "ok",
+        "detail": "인천 출발 20편"
+      },
+      {
+        "name": "후기",
+        "result": "ok",
+        "detail": "0개"
+      },
+      {
+        "name": "이벤트 공지",
+        "result": "ok",
+        "detail": "0개"
+      }
+    ],
+    "failed": 0,
+    "warned": 0
+  },
+  {
+    "site": "NewsDeliver",
+    "steps": [
+      {
+        "name": "로그인",
+        "result": "fail",
+        "detail": "HTTP 503 현재 점검 중이에요. 잠시 후 다시 시도해 주세요."
+      }
+    ],
+    "failed": 1,
+    "warned": 0
+  }
+]
