@@ -1,33 +1,12 @@
-# 사이트 점검 리포트 (2026-12-31 21:44 KST)
+# 사이트 점검 리포트 (2027-01-01 11:08 KST)
 
-**문제 7건 발견**
+**문제 없음** ✅
 
 | 사이트 | 결과 | 서버 깨우기 | 로그인 |
 |---|---|---|---|
 | 가전무쌍 | ✅ | 0초 | 성공 |
-| Persona | ✅ | 33초 | 성공 |
-| Moodiary | ✅ | 28초 | 성공 |
-| Neatly | ✅ | 27초 | 성공 |
-| ClearWay | ✅ | 26초 | 건너뜀 |
-| NewsDeliver | ❌ 7건 | 18초 | ❌ 실패 |
-
-## NewsDeliver
-https://news.junyoungp.dev
-
-- **로그인 실패** (로그인 화면에서 넘어가지 않음)
-
-### `/` (3.6초 · 두 번 확인)
-- **API/리소스 실패**: GET 503 /api/age-news
-- **API/리소스 실패**: GET 503 /api/v1/home
-
-### `/news` (3.8초 · 두 번 확인)
-- **API/리소스 실패**: GET 503 /api/v1/news
-
-### `/global-news` (3.6초 · 두 번 확인)
-- **API/리소스 실패**: GET 503 /api/v1/global-news
-
-### `/search` (3.7초 · 두 번 확인)
-- **API/리소스 실패**: GET 503 /api/v1/search
-
-### `/subscribe` (3.7초 · 두 번 확인)
-- **API/리소스 실패**: GET 503 /api/v1/subscribe
+| Persona | ✅ | 65초 | 성공 |
+| Moodiary | ✅ | 92초 | 성공 |
+| Neatly | ✅ | 29초 | 성공 |
+| ClearWay | ✅ | 24초 | 건너뜀 |
+| NewsDeliver | ✅ | 0초 | 성공 |
